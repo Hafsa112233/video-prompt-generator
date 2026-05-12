@@ -1,0 +1,4 @@
+groq
+pypdf
+fpdf2
+python-dotenv
